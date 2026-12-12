@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "catalogId": "nrsuite-ducky",
+  "catalogVersion": "1.0.0",
+  "generatedAt": "2026-12-12T06:23:49Z",
+  "repository": "NRSuite/Ducky-payloads",
+  "ref": "main",
+  "license": "GPL-3.0-or-later",
+  "attribution": "NRSuite and individual payload authors",
+  "platforms": [
+    {
+      "id": "windows",
+      "name": "Windows",
+      "order": 10
+    },
+    {
+      "id": "linux",
+      "name": "Linux",
+      "order": 20
+    },
+    {
+      "id": "macos",
+      "name": "macOS",
+      "order": 30
+    },
+    {
+      "id": "android",
+      "name": "Android",
+      "order": 40
+    }
+  ]
+}

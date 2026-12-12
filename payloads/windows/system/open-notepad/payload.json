@@ -1,0 +1,16 @@
+{
+  "id": "windows.system.open-notepad",
+  "name": "Open Notepad",
+  "description": "Opens Notepad from the Windows Run dialog.",
+  "categoryId": "windows.system",
+  "script": "payload.txt",
+  "tags": [
+    "demo",
+    "gui",
+    "non-destructive"
+  ],
+  "risk": "low",
+  "requiresAdmin": false,
+  "author": "NRSuite",
+  "license": "GPL-3.0-or-later"
+}

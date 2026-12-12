@@ -1,0 +1,16 @@
+{
+  "id": "windows.files.open-file-explorer",
+  "name": "Open File Explorer",
+  "description": "Opens File Explorer using the Windows shortcut.",
+  "categoryId": "windows.files",
+  "script": "payload.txt",
+  "tags": [
+    "demo",
+    "gui",
+    "non-destructive"
+  ],
+  "risk": "low",
+  "requiresAdmin": false,
+  "author": "NRSuite",
+  "license": "GPL-3.0-or-later"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "linux.shell.open-terminal",
+  "name": "Open Terminal",
+  "description": "Opens a terminal on common Linux desktop environments.",
+  "categoryId": "linux.shell",
+  "script": "payload.txt",
+  "tags": [
+    "demo",
+    "terminal",
+    "non-destructive"
+  ],
+  "risk": "low",
+  "requiresAdmin": false,
+  "author": "NRSuite",
+  "license": "GPL-3.0-or-later"
+}

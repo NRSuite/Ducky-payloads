@@ -1,0 +1,16 @@
+{
+  "id": "macos.system.open-spotlight",
+  "name": "Open Spotlight",
+  "description": "Opens Spotlight, searches for Finder, and launches it.",
+  "categoryId": "macos.system",
+  "script": "payload.txt",
+  "tags": [
+    "demo",
+    "gui",
+    "non-destructive"
+  ],
+  "risk": "low",
+  "requiresAdmin": false,
+  "author": "NRSuite",
+  "license": "GPL-3.0-or-later"
+}

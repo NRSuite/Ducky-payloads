@@ -68,13 +68,13 @@
   ],
   "payloads": [
     {
-      "id": "windows.system.open-notepad",
-      "name": "Open Notepad",
-      "description": "Opens Notepad from the Windows Run dialog.",
+      "id": "windows.system.open-calculator",
+      "name": "Open Calculator",
+      "description": "Opens the Windows Calculator from the Run dialog.",
       "categoryId": "windows.system",
-      "path": "payloads/windows/system/open-notepad.txt",
-      "sha256": "8cbed8e9bebb900164d6368a4ef07b8f95f3c44bcd473700c96b62229e8aee99",
-      "sizeBytes": 118,
+      "path": "payloads/windows/system/open-calculator/payload.txt",
+      "sha256": "8261bfd9576771a3f310cc6eb5159b03b9680dd93d17ea2e54a1615d7a9f9d32",
+      "sizeBytes": 122,
       "tags": [
         "demo",
         "gui",
@@ -86,13 +86,13 @@
       "license": "GPL-3.0-or-later"
     },
     {
-      "id": "windows.system.open-calculator",
-      "name": "Open Calculator",
-      "description": "Opens the Windows Calculator from the Run dialog.",
+      "id": "windows.system.open-notepad",
+      "name": "Open Notepad",
+      "description": "Opens Notepad from the Windows Run dialog.",
       "categoryId": "windows.system",
-      "path": "payloads/windows/system/open-calculator.txt",
-      "sha256": "8261bfd9576771a3f310cc6eb5159b03b9680dd93d17ea2e54a1615d7a9f9d32",
-      "sizeBytes": 122,
+      "path": "payloads/windows/system/open-notepad/payload.txt",
+      "sha256": "8cbed8e9bebb900164d6368a4ef07b8f95f3c44bcd473700c96b62229e8aee99",
+      "sizeBytes": 118,
       "tags": [
         "demo",
         "gui",
@@ -108,7 +108,7 @@
       "name": "Open File Explorer",
       "description": "Opens File Explorer using the Windows shortcut.",
       "categoryId": "windows.files",
-      "path": "payloads/windows/files/open-file-explorer.txt",
+      "path": "payloads/windows/files/open-file-explorer/payload.txt",
       "sha256": "915dd7c4be663b458bfa78a72409a83250f1e160a8124b9f2fbd6c2018611067",
       "sizeBytes": 92,
       "tags": [
@@ -126,7 +126,7 @@
       "name": "Open Terminal",
       "description": "Opens a terminal on common Linux desktop environments.",
       "categoryId": "linux.shell",
-      "path": "payloads/linux/shell/open-terminal.txt",
+      "path": "payloads/linux/shell/open-terminal/payload.txt",
       "sha256": "a3878329663f108b2907b81f8c79a8a699b383587e8be7e238d9687643adf271",
       "sizeBytes": 104,
       "tags": [
@@ -144,7 +144,7 @@
       "name": "Open Spotlight",
       "description": "Opens Spotlight, searches for Finder, and launches it.",
       "categoryId": "macos.system",
-      "path": "payloads/macos/system/open-spotlight.txt",
+      "path": "payloads/macos/system/open-spotlight/payload.txt",
       "sha256": "3f1b985a6adc859f34ec7228eca393f598cb26ed368bcb65b4ddf9ad6b5a9bba",
       "sizeBytes": 133,
       "tags": [
@@ -162,7 +162,7 @@
       "name": "Type Demo Text",
       "description": "Types a short demo string into the focused Android text field.",
       "categoryId": "android.input",
-      "path": "payloads/android/input/type-demo-text.txt",
+      "path": "payloads/android/input/type-demo-text/payload.txt",
       "sha256": "c89bd90f868e6fc874e14b2cfe8db64527a8799590d53254fc05bfda104dbb6c",
       "sizeBytes": 138,
       "tags": [

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "windows.system",
+    "platformId": "windows",
+    "name": "System",
+    "description": "Basic Windows system actions.",
+    "order": 10
+  },
+  {
+    "id": "windows.files",
+    "platformId": "windows",
+    "name": "Files",
+    "description": "File Explorer and filesystem navigation.",
+    "order": 20
+  },
+  {
+    "id": "linux.shell",
+    "platformId": "linux",
+    "name": "Shell",
+    "description": "Terminal and shell workflow payloads.",
+    "order": 10
+  },
+  {
+    "id": "macos.system",
+    "platformId": "macos",
+    "name": "System",
+    "description": "Basic macOS system and application actions.",
+    "order": 10
+  },
+  {
+    "id": "android.input",
+    "platformId": "android",
+    "name": "Input",
+    "description": "Text and navigation input for focused Android fields.",
+    "order": 10
+  }
+]

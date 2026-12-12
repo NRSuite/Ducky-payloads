@@ -1,0 +1,16 @@
+{
+  "id": "android.input.type-demo-text",
+  "name": "Type Demo Text",
+  "description": "Types a short demo string into the focused Android text field.",
+  "categoryId": "android.input",
+  "script": "payload.txt",
+  "tags": [
+    "demo",
+    "input",
+    "non-destructive"
+  ],
+  "risk": "low",
+  "requiresAdmin": false,
+  "author": "NRSuite",
+  "license": "GPL-3.0-or-later"
+}
