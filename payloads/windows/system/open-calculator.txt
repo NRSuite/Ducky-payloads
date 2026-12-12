@@ -1,0 +1,7 @@
+REM NRSuite DuckyScript
+REM Opens the Windows Calculator from the Run dialog.
+DELAY 500
+GUI r
+DELAY 500
+STRING calc
+ENTER

@@ -1,0 +1,7 @@
+REM NRSuite DuckyScript
+REM Opens Spotlight, searches for Finder, and launches it.
+DELAY 500
+GUI SPACE
+DELAY 500
+STRING Finder
+ENTER

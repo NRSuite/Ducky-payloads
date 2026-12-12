@@ -1,0 +1,7 @@
+REM NRSuite DuckyScript
+REM Opens Notepad from the Windows Run dialog.
+DELAY 500
+GUI r
+DELAY 500
+STRING notepad
+ENTER

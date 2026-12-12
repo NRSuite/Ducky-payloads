@@ -1,0 +1,4 @@
+REM NRSuite DuckyScript
+REM Opens a terminal on common Linux desktop environments.
+DELAY 500
+CTRL ALT t

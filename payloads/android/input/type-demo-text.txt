@@ -1,0 +1,4 @@
+REM NRSuite DuckyScript
+REM Focus a text field on the Android host before running this payload.
+DELAY 500
+STRING NRSuite DuckyScript demo

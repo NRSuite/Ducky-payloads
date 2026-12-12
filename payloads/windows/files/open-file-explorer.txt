@@ -1,0 +1,4 @@
+REM NRSuite DuckyScript
+REM Opens File Explorer using the Windows shortcut.
+DELAY 500
+GUI e
